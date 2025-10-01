@@ -37,7 +37,7 @@ Here’s a quick look at the project:
 
 ## 🌐 Live Demo  
 
-👉 [Click here to view the live site](https://your-username.github.io/foodie-hamburger/)  
+👉 [Click here to view the live site](https://foodie-hamburger-website-javascript.netlify.app/)  
 
 
 ---
